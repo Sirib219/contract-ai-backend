@@ -1,0 +1,7 @@
+/* global.css
+	This file previously contained an invalid JS-style import which broke PostCSS.
+	The Tailwind + global styles are in `src/styles/index.css` and imported from
+	`src/main.jsx`. Keep this file as a placeholder for any non-Tailwind global
+	CSS you want to add later.
+
+*/
